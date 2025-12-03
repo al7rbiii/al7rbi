@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/50sa</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/608711485849337856/1377116840031162408/indir_48.gif?ex=69319fc0&is=69304e40&hm=366b688e85dc78a70cdf529bc6425aae0f785732f9a7da3a9d17ba13b3664545&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #0000ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .image-container img {
+            width: 300px;   /* 🔥 هنا صغّرت حجم الصورة */
+            height: auto;
+            border: 2px solid #ffffff; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.7); 
+        }
+
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ffffff; 
+            text-shadow: 0px 0px 8px #ffffff, 0px 0px 15px #ffffff, 0px 0px 25px #ffffff; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #fc02bd; 
+            text-shadow: 0px 0px 8px #fa05b0, 0px 0px 15px #ffffff, 0px 0px 25px #ffffff; 
+            letter-spacing: 4.5px; 
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1420847676974567606/1445857975888777379/rrr.jpg?ex=6931dfac&is=69308e2c&hm=d602215d1f2ed15b09ae9316b8d6bc5020da051dc682b0de9ccc75177b47cab2&">
+    </div>
+
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1420847676974567606/1445858903165501552/Y2meta.app_-_Game_of_Thrones_-_Robb_Stark_death_music_128_kbps_1.mp3?ex=6931e089&is=69308f09&hm=018a74b3397912e096a74dc652bcfc3933d0c425d8b4af0c1c6fe678bb82678b&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="info" id="ip-info"></div>
+
+    <div class="text">my user discord 50sa</div>
+
+    <script>
+        fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+
+</body>
+</html>
